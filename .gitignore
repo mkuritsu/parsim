@@ -1,0 +1,13 @@
+.vscode/
+parsim
+parsim-omp
+parsim-omp-debug
+parsim-omp-debug-prints
+parsim-debug
+parsim-debug-prints
+parsim-mpi
+parsim-mpi-debug
+parsim-mpi-debug-prints
+*.pdb
+*.exe
+*.o
